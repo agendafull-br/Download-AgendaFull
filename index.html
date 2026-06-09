@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <meta name="description" content="Baixe o APK da AgendaFull™ e tenha mais praticidade na sua barbearia. Instalação rápida e segura.">
+  <meta name="theme-color" content="#4a0e4e">
+  <title>AgendaFull™ - Download APK</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at 30% 10%, #8a2be2, #4a0e4e 80%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      margin: 0;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: absolute;
+      width: 150%;
+      height: 150%;
+      background: radial-gradient(circle at 50% 0%, rgba(255,255,255,0.08) 0%, transparent 60%);
+      top: -30%;
+      left: -25%;
+      pointer-events: none;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 600px;
+      background: rgba(255, 255, 255, 0.07);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 3rem;
+      padding: 3rem 2rem;
+      box-shadow: 0 30px 50px rgba(0, 0, 0, 0.5), inset 0 0 20px rgba(255, 255, 255, 0.05);
+      text-align: center;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2rem;
+      animation: floatUp 0.8s ease-out;
+    }
+
+    @keyframes floatUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .logo-icon {
+      font-size: 4.5rem;
+      filter: drop-shadow(0 8px 12px rgba(0,0,0,0.4));
+      animation: pulseBarber 2.5s infinite;
+      margin-bottom: -0.5rem;
+    }
+
+    @keyframes pulseBarber {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.08); }
+    }
+
+    .app-name {
+      font-size: 2.8rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      background: linear-gradient(to right, #ffffff, #e9d5ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      text-shadow: 0 0 20px rgba(255,255,255,0.3);
+      line-height: 1.1;
+    }
+    .app-name span {
+      font-size: 1.8rem;
+      vertical-align: super;
+      -webkit-text-fill-color: #d8b4fe;
+      background: none;
+    }
+
+    .tagline {
+      font-size: 1.25rem;
+      font-weight: 400;
+      color: rgba(255, 255, 255, 0.85);
+      margin-top: -0.8rem;
+      max-width: 350px;
+      line-height: 1.6;
+      text-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    .download-btn {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      justify-content: center;
+      background: linear-gradient(135deg, #c084fc, #7c3aed);
+      color: white;
+      text-decoration: none;
+      font-size: 1.8rem;
+      font-weight: 700;
+      padding: 1.5rem 3.5rem;
+      border-radius: 5rem;
+      margin: 0.8rem 0 0.2rem;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5), 0 0 0 4px rgba(255, 255, 255, 0.2);
+      transition: all 0.25s ease;
+      letter-spacing: 0.5px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      position: relative;
+      overflow: hidden;
+      animation: gentlePulse 2.2s infinite;
+      width: fit-content;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .download-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), 0 0 0 6px rgba(255, 255, 255, 0.35);
+      background: linear-gradient(135deg, #d8b4fe, #8b5cf6);
+    }
+
+    .download-btn:active {
+      transform: scale(0.97);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5), 0 0 0 2px rgba(255, 255, 255, 0.5);
+    }
+
+    @keyframes gentlePulse {
+      0%, 100% { box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5), 0 0 0 4px rgba(255, 255, 255, 0.2); }
+      50% { box-shadow: 0 20px 45px rgba(123, 44, 191, 0.6), 0 0 0 8px rgba(255, 255, 255, 0.3); }
+    }
+
+    .download-btn .btn-icon {
+      font-size: 2.2rem;
+      filter: drop-shadow(0 2px 5px rgba(0,0,0,0.3));
+    }
+
+    /* NOVA SEÇÃO DE INSTRUÇÕES */
+    .instructions {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border-radius: 2rem;
+      padding: 1.8rem 1.5rem;
+      width: 100%;
+      text-align: left;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      margin-top: 0.5rem;
+    }
+
+    .instructions h3 {
+      font-size: 1.3rem;
+      font-weight: 600;
+      margin-bottom: 1.2rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: #f3e8ff;
+    }
+
+    .step {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      margin-bottom: 1rem;
+      font-size: 0.95rem;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .step-number {
+      background: #c084fc;
+      color: #1e0033;
+      font-weight: 700;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 0.9rem;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    }
+
+    .step-text {
+      line-height: 1.5;
+      flex: 1;
+    }
+
+    .step-text strong {
+      color: #fbbf24;
+      font-weight: 600;
+    }
+
+    .extra-note {
+      background: rgba(0, 0, 0, 0.3);
+      padding: 0.7rem 1rem;
+      border-radius: 1rem;
+      margin-top: 1.2rem;
+      font-size: 0.85rem;
+      color: #ddd;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .footer {
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.5);
+      margin-top: 0.5rem;
+      letter-spacing: 0.5px;
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 2.5rem 1.5rem;
+        border-radius: 2.5rem;
+      }
+      .app-name {
+        font-size: 2.2rem;
+      }
+      .download-btn {
+        font-size: 1.5rem;
+        padding: 1.2rem 2.5rem;
+      }
+      .tagline {
+        font-size: 1.1rem;
+      }
+      .instructions {
+        padding: 1.2rem 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Ícone de barbearia -->
+    <div class="logo-icon" aria-hidden="true">💈</div>
+
+    <!-- Nome do app -->
+    <h1 class="app-name">AgendaFull<span>™</span></h1>
+
+    <!-- Mensagem principal -->
+    <p class="tagline">
+      Baixe o APK da AgendaFull e tenha mais praticidade na sua barbearia.
+    </p>
+
+    <!-- Botão de download gigante -->
+    <a href="https://drive.google.com/uc?export=download&id=1crm52VWu7zgHhhwClHwHBeNwNuDhvKib"
+       class="download-btn" download>
+      <span class="btn-icon">⬇️</span> Baixar APK
+    </a>
+
+    <!-- INSTRUÇÕES DE INSTALAÇÃO -->
+    <div class="instructions">
+      <h3>📱 Como instalar o app</h3>
+      <div class="step">
+        <span class="step-number">1</span>
+        <span class="step-text">Toque em <strong>"Baixar APK"</strong> acima. O arquivo ficará na pasta <strong>Downloads</strong> do celular.</span>
+      </div>
+      <div class="step">
+        <span class="step-number">2</span>
+        <span class="step-text">Abra o arquivo baixado (<strong>AgendaFull.apk</strong>). Se aparecer um aviso, toque em <strong>"Configurações"</strong>.</span>
+      </div>
+      <div class="step">
+        <span class="step-number">3</span>
+        <span class="step-text">Ative a opção <strong>"Permitir instalação deste aplicativo"</strong> ou <strong>"Fontes desconhecidas"</strong> para o navegador/gerenciador de arquivos.</span>
+      </div>
+      <div class="step">
+        <span class="step-number">4</span>
+        <span class="step-text">Volte e toque em <strong>"Instalar"</strong>. Pronto! O ícone da AgendaFull aparecerá na sua tela.</span>
+      </div>
+      <div class="extra-note">
+        <span>🔒</span> Fique tranquilo: nosso APK é seguro e não prejudica seu aparelho.
+      </div>
+    </div>
+
+    <!-- Rodapé -->
+    <div class="footer">
+      AgendaFull™ &copy; 2025 · www.agendafull.com
+    </div>
+  </div>
+</body>
+</html>
